@@ -33,35 +33,35 @@ Conducting research on composite materials, including:
 
 **Programming & Markup Languages**
 <p>
-  <a href="https://skillicons.dev">
+  <a href="https://github.com/laurance18">
     <img src="https://skillicons.dev/icons?i=c,cpp,py,js,matlab,html,css,md" />
   </a>
 </p>
 
 **Frameworks & Libraries**
 <p>
-  <a href="https://skillicons.dev">
+  <a href="https://github.com/laurance18">
     <img src="https://skillicons.dev/icons?i=react,nextjs,vite,qt,opencv" />
   </a>
 </p>
 
 **Development Tools & Platforms**
 <p>
-  <a href="https://skillicons.dev">
+  <a href="https://github.com/laurance18">
     <img src="https://skillicons.dev/icons?i=git,github,unity,figma,firebase,supabase,vercel" />
   </a>
 </p>
 
 **Hardware & Operating Systems**
 <p>
-  <a href="https://skillicons.dev">
+  <a href="https://github.com/laurance18">
     <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux,windows" />
   </a>
 </p>
 
 **Productivity Software**
 <p>
-  <a href="https://skillicons.dev">
+  <a href="https://github.com/laurance18">
     <img src="https://skillicons.dev/icons?i=notion,obsidian" />
   </a>
 </p>
