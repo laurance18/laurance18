@@ -11,17 +11,16 @@ Member of the [Computational Multiscale Mechanics of Materials Laboratory (CM3L)
 
 Conducting research on composite materials, including:
 - Classical Lamination Theory (CLT)
-- Double-Double (DD) Laminate Design  
-- Laminate search optimization
+- Double-Double (DD) Laminate Design
 
 🔭 **Currently Working On**  
 - Developing computational models for the analysis and optimization of composite laminates  
 - Applying the Finite Element Method (FEM) to real-world engineering problems
+- Personal fluid simulation project
 
 🌱 **Currently Learning**  
 - Advanced Finite Element Method (FEM) and Analysis  
 - Composite materials modeling and simulation  
-- Python and scientific computing libraries (NumPy, SciPy, Matplotlib, etc.)  
 
 📫 **How to Reach Me**  
 - Discord: `laurance`
