@@ -9,9 +9,10 @@ Junior Mechanical Engineering student at İzmir Institute of Technology (IZTECH)
 🔬 **Research & Lab Work**  
 Member of the [Computational Multiscale Mechanics of Materials Laboratory (CM3L)](https://github.com/laurance18/cm3l-research) at IZTECH.
 
-Conducting research on composite materials, including:
+Conducting research on composite materials and computational methods, including:
 - Classical Lamination Theory (CLT)
 - Double-Double (DD) Laminate Design
+- Peridynamic (PD) Theory & Peridynamic Differential Operator (PDDO)
 
 🔭 **Currently Working On**  
 - Developing computational models for the analysis and optimization of composite laminates  
@@ -20,7 +21,8 @@ Conducting research on composite materials, including:
 
 🌱 **Currently Learning**  
 - Advanced Finite Element Method (FEM) and Analysis  
-- Composite materials modeling and simulation  
+- Composite materials modeling and simulation
+- Applications of PDDO
 
 📫 **How to Reach Me**  
 - Discord: `laurance`
