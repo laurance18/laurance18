@@ -4,7 +4,7 @@
 ---
 
 🎓 **Education**  
-Junior Mechanical Engineering student at İzmir Institute of Technology (IZTECH)
+Senior Mechanical Engineering student at İzmir Institute of Technology (IZTECH)
 
 🔬 **Research & Lab Work**  
 Member of the [Computational Multiscale Mechanics of Materials Laboratory (CM3L)](https://github.com/laurance18/cm3l-research) at IZTECH.
