@@ -7,7 +7,7 @@
 Senior Mechanical Engineering student at İzmir Institute of Technology (IZTECH)
 
 🔬 **Research & Lab Work**  
-Member of the [Computational Multiscale Mechanics of Materials Laboratory (CM3L)](https://github.com/laurance18/cm3l-research) at IZTECH.
+Member of the Computational Multiscale Mechanics of Materials Laboratory (CM3L) at IZTECH.
 
 Conducting research on composite materials and computational methods, including:
 - Classical Lamination Theory (CLT)
