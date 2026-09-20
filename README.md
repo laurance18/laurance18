@@ -25,7 +25,6 @@ Conducting research on composite materials and computational methods, including:
 - Applications of PDDO
 
 📫 **How to Reach Me**  
-- Discord: `laurance`
 - [LinkedIn](https://linkedin.com/in/deniz-isik-me)
 
 ---
