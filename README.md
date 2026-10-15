@@ -15,7 +15,7 @@ Conducted research on composite materials and computational methods, including:
 - Peridynamic Theory & Peridynamic Differential Operator
 
 📄 **Publication**  
-- **D. Işık**, R. Sasanian, M. Dördüncü, "[Heat Conduction Analysis of Functionally Graded Materials Using Peridynamic Theory](https://dergipark.org.tr/en/pub/jdeu/article/1933906)," *Journal of Dynamics, Energy and Utility*, vol. 2, no. 1, pp. 25–34, 2026.
+- **D. Işık**, R. Sasanian, M. Dördüncü, "[Heat Conduction Analysis of Functionally Graded Materials Using Peridynamic Theory](https://dergipark.org.tr/en/pub/jdeu/article/1933906)" *Journal of Dynamics, Energy and Utility*, vol. 2, no. 1, pp. 25–34, 2026.
 
 🔭 **Currently Working On**  
 - **Senior design project:** Design, CFD analysis and testing of a centrifugal blood pump for short-term ECMO support, covering parametric impeller/volute design, rotating-machinery CFD, hemolysis modeling, and 3D-printed prototype testing in a closed loop
