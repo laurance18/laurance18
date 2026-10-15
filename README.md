@@ -1,28 +1,31 @@
 <h1 align="center">Deniz Işık</h1>
-<h3 align="center">Mechanical Engineering Student | Composite Design & Analysis</h3>
+<h3 align="center">Mechanical Engineering Student | Computational Mechanics & CFD</h3>
 
 ---
 
 🎓 **Education**  
 Senior Mechanical Engineering student at İzmir Institute of Technology (IZTECH)
 
-🔬 **Research & Lab Work**  
-Member of the Computational Multiscale Mechanics of Materials Laboratory (CM3L) at IZTECH.
+🔬 **Research Experience**  
+Former member of the Computational Multiscale Mechanics of Materials Laboratory (CM3L) at IZTECH.
 
-Conducting research on composite materials and computational methods, including:
-- Classical Lamination Theory (CLT)
+Conducted research on composite materials and computational methods, including:
+- Classical Lamination Theory
 - Double-Double (DD) Laminate Design
-- Peridynamic (PD) Theory & Peridynamic Differential Operator (PDDO)
+- Peridynamic Theory & Peridynamic Differential Operator
+
+📄 **Publication**  
+- **D. Işık**, R. Sasanian, M. Dördüncü, "[Heat Conduction Analysis of Functionally Graded Materials Using Peridynamic Theory](https://dergipark.org.tr/en/pub/jdeu/article/1933906)," *Journal of Dynamics, Energy and Utility*, vol. 2, no. 1, pp. 25–34, 2026.
 
 🔭 **Currently Working On**  
-- Developing computational models for the analysis and optimization of composite laminates  
+- **Senior design project:** Design, CFD analysis and testing of a centrifugal blood pump for short-term ECMO support, covering parametric impeller/volute design, rotating-machinery CFD, hemolysis modeling, and 3D-printed prototype testing in a closed loop
 - Applying the Finite Element Method (FEM) to real-world engineering problems
 - Personal fluid simulation project
 
 🌱 **Currently Learning**  
-- Advanced Finite Element Method (FEM) and Analysis  
-- Composite materials modeling and simulation
-- Applications of PDDO
+- CFD of rotating machinery (MRF & sliding mesh, k-ω SST turbulence modeling)
+- Blood-damage (hemolysis) modeling with Lagrangian particle tracking
+- Advanced Finite Element Method (FEM) and Analysis
 
 📫 **How to Reach Me**  
 - [LinkedIn](https://linkedin.com/in/deniz-isik-me)
