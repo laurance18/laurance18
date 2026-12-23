@@ -55,7 +55,8 @@ def rate(s):                            # ds/dt of a fluid particle
 
 
 # ---- page mapping ----
-W, H = 1000, 340
+W, H = 1000, 340                        # flow area; the tagline sits below it
+FULL = 404
 CX, CY, SCALE = 690, 176, 64            # px of the airfoil middle, px per unit length
 RAKE = 412
 px = lambda p: (CX + SCALE * p.real, CY - SCALE * p.imag)
@@ -140,9 +141,8 @@ def text(string, weight, size, x, y):
     return out
 
 
-name = text("Deniz Işık", 600, 88, 4, 172)
-sub1 = text("Computational mechanics and CFD", 500, 26, 7, 216)
-sub2 = text("Mechanical engineering, IZTECH", 500, 26, 7, 250)
+name = text("Deniz Işık", 600, 96, 2, 203)
+tagline = text("Mechanical Engineering Student | Computational Mechanics & CFD", 500, 35, 5, 388)
 
 THEMES = {
     "dark": dict(ink="#f0f6fc", soft="#9198a1", line="#6e7f94", dot="#f0f6fc", foil="#f0f6fc",
@@ -151,17 +151,17 @@ THEMES = {
                   low="#0969da", high="#d1242f", tint=.13),
 }
 for theme, c in THEMES.items():
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
-<title id="t">Deniz Işık. Computational mechanics and CFD. Animated flow past an airfoil.</title>
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {FULL}" role="img" aria-labelledby="t">
+<title id="t">Deniz Işık. Mechanical Engineering Student | Computational Mechanics &amp; CFD. Animated flow past an airfoil.</title>
 <style>.s{{display:none}}@media (prefers-reduced-motion:reduce){{.m{{display:none}}.s{{display:inline}}}}</style>
 <defs><linearGradient id="g"><stop offset="0" stop-color="#000"/><stop offset=".22" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
-<mask id="f" maskUnits="userSpaceOnUse" x="{RAKE}" y="0" width="{W - RAKE}" height="{H}"><rect x="{RAKE}" width="{W - RAKE}" height="{H}" fill="url(#g)"/></mask></defs>
+<mask id="f" maskUnits="userSpaceOnUse" x="{RAKE}" y="0" width="{W - RAKE}" height="{H}"><rect x="{RAKE}" width="{W - RAKE}" height="{H}" fill="url(#g)"/></mask><clipPath id="c"><rect x="{RAKE - 4}" width="{W - RAKE + 4}" height="{H}"/></clipPath></defs>
 <g mask="url(#f)" fill-opacity="{c['tint']}" fill-rule="evenodd"><g fill="{c['low']}">{"".join(f'<path d="{d}"/>' for d in suction)}</g><g fill="{c['high']}">{"".join(f'<path d="{d}"/>' for d in stagn)}</g></g>
-<path d="{"".join(lines)}" fill="none" stroke="{c['line']}" stroke-width="1" stroke-opacity=".45"/>
+<g clip-path="url(#c)"><path d="{"".join(lines)}" fill="none" stroke="{c['line']}" stroke-width="1" stroke-opacity=".45"/>
 <g class="m" fill="{c['dot']}">{"".join(moving)}</g>
-<path class="s" d="{"".join(still)}" stroke="{c['dot']}" stroke-width="4.6" stroke-linecap="round"/>
+<path class="s" d="{"".join(still)}" stroke="{c['dot']}" stroke-width="4.6" stroke-linecap="round"/></g>
 <path d="{foil}" fill="{c['foil']}"/>
-<path d="{name}" fill="{c['ink']}"/><path d="{sub1}{sub2}" fill="{c['soft']}"/>
+<path d="{name}" fill="{c['ink']}"/><path d="{tagline}" fill="{c['soft']}"/>
 </svg>
 '''
     (OUT / f"banner-{theme}.svg").write_text(svg, encoding="utf-8")
