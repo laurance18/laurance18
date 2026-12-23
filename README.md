@@ -50,44 +50,29 @@ Former member of the **Computational Multiscale Mechanics of Materials Laborator
 **Programming and markup**
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,py,js,matlab,html,css,md&theme=dark">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,matlab,html,css,md&theme=light" alt="C, C++, Python, JavaScript, MATLAB, HTML, CSS, Markdown">
-</picture>
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,matlab,html,css,md" alt="C, C++, Python, JavaScript, MATLAB, HTML, CSS, Markdown">
 </p>
 
 **Frameworks and libraries**
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,qt,opencv&theme=dark">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,qt,opencv&theme=light" alt="React, Next.js, Vite, Qt, OpenCV">
-</picture>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,qt,opencv" alt="React, Next.js, Vite, Qt, OpenCV">
 </p>
 
 **Development tools and platforms**
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,unity,figma,firebase,supabase,vercel&theme=dark">
-  <img src="https://skillicons.dev/icons?i=git,github,unity,figma,firebase,supabase,vercel&theme=light" alt="Git, GitHub, Unity, Figma, Firebase, Supabase, Vercel">
-</picture>
+  <img src="https://skillicons.dev/icons?i=git,github,unity,figma,firebase,supabase,vercel" alt="Git, GitHub, Unity, Figma, Firebase, Supabase, Vercel">
 </p>
 
 **Hardware and operating systems**
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino,raspberrypi,linux,windows&theme=dark">
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux,windows&theme=light" alt="Arduino, Raspberry Pi, Linux, Windows">
-</picture>
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux,windows" alt="Arduino, Raspberry Pi, Linux, Windows">
 </p>
 
 **Productivity**
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=notion,obsidian&theme=dark">
-  <img src="https://skillicons.dev/icons?i=notion,obsidian&theme=light" alt="Notion, Obsidian">
-</picture>
+  <img src="https://skillicons.dev/icons?i=notion,obsidian" alt="Notion, Obsidian">
 </p>
